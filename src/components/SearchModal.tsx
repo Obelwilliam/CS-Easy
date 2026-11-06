@@ -21,6 +21,7 @@ interface SearchModalProps {
   onNavigateCourse: (id: string) => void;
   onNavigateArticle: (id: string) => void;
   onNavigateExam: (id: string) => void;
+  onNavigateChat?: () => void;
 }
 
 export const SearchModal: React.FC<SearchModalProps> = ({
@@ -30,6 +31,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   onNavigateCourse,
   onNavigateArticle,
   onNavigateExam,
+  onNavigateChat,
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
@@ -64,6 +66,28 @@ export const SearchModal: React.FC<SearchModalProps> = ({
   const results: SearchResultItem[] = [];
 
   if (query.length > 0) {
+    // 0. AI Tutor match
+    if (onNavigateChat && (
+      'ai tutor'.includes(query) ||
+      'gemini'.includes(query) ||
+      'chatbot'.includes(query) ||
+      'chat'.includes(query) ||
+      'ask'.includes(query) ||
+      'assistant'.includes(query)
+    )) {
+      results.push({
+        id: 'ai-tutor-item',
+        type: 'course',
+        title: 'Gemini AI Computer Science Tutor',
+        category: 'Interactive AI',
+        snippet: 'Chat with our multi-turn AI tutor powered by Gemini to ask questions, debug code, and drill concepts.',
+        urlAction: () => {
+          onNavigateChat();
+          onClose();
+        },
+      });
+    }
+
     // 1. Lessons
     LESSONS.forEach((l) => {
       if (

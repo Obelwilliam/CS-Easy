@@ -8,11 +8,12 @@ import {
   ArrowRight, 
   Copy, 
   Check, 
-  HelpCircle,
-  Lightbulb,
-  AlertCircle,
-  Clock,
-  BookOpen
+  HelpCircle, 
+  Lightbulb, 
+  AlertCircle, 
+  Clock, 
+  BookOpen,
+  Sparkles
 } from 'lucide-react';
 import { Lesson, Course } from '../types';
 import { COURSES, LESSONS } from '../data/coursesData';
@@ -30,6 +31,7 @@ interface LessonReaderProps {
   onNavigateLesson: (newLessonId: string) => void;
   onBackToCourse: (courseId: string) => void;
   onOpenAdSenseGuide: () => void;
+  onOpenChat?: (context?: string) => void;
 }
 
 export const LessonReader: React.FC<LessonReaderProps> = ({
@@ -37,6 +39,7 @@ export const LessonReader: React.FC<LessonReaderProps> = ({
   onNavigateLesson,
   onBackToCourse,
   onOpenAdSenseGuide,
+  onOpenChat,
 }) => {
   const lesson = LESSONS.find((l) => l.id === lessonId) || LESSONS[0];
   const course = COURSES.find((c) => c.id === lesson.courseId) || COURSES[0];
@@ -201,6 +204,17 @@ export const LessonReader: React.FC<LessonReaderProps> = ({
                 </div>
 
                 <div className="flex items-center gap-2">
+                  {onOpenChat && (
+                    <button
+                      onClick={() => onOpenChat(lesson.title)}
+                      className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 hover:bg-blue-100 dark:hover:bg-blue-900/40 rounded-lg border border-blue-200 dark:border-blue-800 transition-colors"
+                      title="Ask Gemini AI Tutor about this lesson"
+                    >
+                      <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+                      <span>Ask AI Tutor</span>
+                    </button>
+                  )}
+
                   <button
                     onClick={handlePrint}
                     className="flex items-center gap-1.5 px-3 py-1.5 text-xs text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"

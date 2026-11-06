@@ -26,8 +26,10 @@ export const Hero: React.FC<HeroProps> = ({
         <div className="max-w-3xl mx-auto text-center space-y-6">
           
           {/* Editorial Kicker (Zero-pill discipline: unboxed clean text) */}
-          <div className="flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
+          <div className="flex flex-wrap items-center justify-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
             <span>Worldwide Free Educational Platform</span>
+            <span aria-hidden="true">·</span>
+            <span>Founded by Obel William Dak</span>
             <span aria-hidden="true">·</span>
             <span>Zero Subscription Required</span>
           </div>
@@ -60,7 +62,7 @@ export const Hero: React.FC<HeroProps> = ({
             </button>
           </div>
 
-          {/* Prompt-mandated prominent buttons: Start Learning, Explore Courses, Take a Quiz */}
+          {/* Prominent buttons: Start Learning, Explore Courses, Take a Quiz, AI Tutor */}
           <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
             <button
               onClick={() => onNavigate('courses')}
@@ -79,10 +81,18 @@ export const Hero: React.FC<HeroProps> = ({
 
             <button
               onClick={() => onNavigate('quizzes')}
+              className="px-5 py-3 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-xl border border-slate-200 dark:border-slate-700 transition-colors flex items-center gap-2"
+            >
+              <Award className="w-4 h-4 text-amber-500" />
+              <span>Take a Quiz</span>
+            </button>
+
+            <button
+              onClick={() => onNavigate('chat')}
               className="px-5 py-3 text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 hover:bg-blue-100 dark:hover:bg-blue-900/40 rounded-xl border border-blue-200 dark:border-blue-800 transition-colors flex items-center gap-2"
             >
-              <Award className="w-4 h-4" />
-              <span>Take a Quiz</span>
+              <Sparkles className="w-4 h-4 text-blue-600" />
+              <span>Ask AI Tutor</span>
             </button>
           </div>
 

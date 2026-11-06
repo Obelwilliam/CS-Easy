@@ -61,7 +61,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </button>
 
           {/* Zone 2: 4-5 concise single-line text navigation links */}
-          <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+          <nav className="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
             <button
               onClick={() => handleNavClick('courses')}
               className={`hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap shrink-0 ${
@@ -79,20 +79,23 @@ export const Navbar: React.FC<NavbarProps> = ({
               Quizzes
             </button>
             <button
+              onClick={() => handleNavClick('chat')}
+              className={`hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 ${
+                activeView === 'chat' ? 'text-blue-600 dark:text-blue-400 font-semibold' : ''
+              }`}
+            >
+              <span>AI Tutor</span>
+              <span className="text-[10px] font-mono px-1.5 py-0.2 rounded bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-300">
+                Gemini
+              </span>
+            </button>
+            <button
               onClick={() => handleNavClick('tools')}
               className={`hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap shrink-0 ${
                 activeView === 'tools' ? 'text-blue-600 dark:text-blue-400 font-semibold' : ''
               }`}
             >
-              Interactive Tools
-            </button>
-            <button
-              onClick={() => handleNavClick('exam-prep')}
-              className={`hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap shrink-0 ${
-                activeView === 'exam-prep' ? 'text-blue-600 dark:text-blue-400 font-semibold' : ''
-              }`}
-            >
-              Exam Prep
+              Tools
             </button>
             <button
               onClick={() => handleNavClick('dashboard')}
@@ -167,6 +170,13 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="w-full text-left px-3 py-2 text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-md"
             >
               All Courses
+            </button>
+            <button
+              onClick={() => handleNavClick('chat')}
+              className="w-full text-left px-3 py-2 text-sm font-medium text-blue-600 dark:text-blue-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-md flex items-center justify-between"
+            >
+              <span>AI CS Tutor (Gemini)</span>
+              <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-blue-100 dark:bg-blue-950">Active</span>
             </button>
             <button
               onClick={() => handleNavClick('quizzes')}

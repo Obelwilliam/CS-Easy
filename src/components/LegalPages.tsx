@@ -66,13 +66,29 @@ export const LegalPages: React.FC<LegalPagesProps> = ({
 
         <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 space-y-6 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
           <section className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 dark:text-white">Our Mission</h2>
+            <h2 className="text-lg font-bold text-slate-900 dark:text-white">Our Mission & Founder</h2>
             <p>
-              CS Made Simple was founded on a simple principle: <strong>Computer Science should be accessible, intuitive, and completely free to anyone with curiosity.</strong> Too many university textbooks obfuscate foundational ideas behind dense mathematical formalisms, while commercial bootcamps demand thousands of dollars for basic curricula.
+              CS Made Simple was founded by Computer Science educator and software developer <strong>Obel William Dak</strong> on a simple principle: <strong>Computer Science should be accessible, intuitive, and completely free to anyone with curiosity.</strong> Too many university textbooks obfuscate foundational ideas behind dense mathematical formalisms, while commercial bootcamps demand thousands of dollars for basic curricula.
             </p>
             <p>
-              We deconstruct complex computing paradigms—from the low-level electrical logic of CPU registers and memory bus hierarchies to abstract distributed network protocols and database normalization—into plain, lucid international English paired with interactive visual simulators.
+              Under the editorial direction of Obel William Dak, we deconstruct complex computing paradigms—from the low-level electrical logic of CPU registers and memory bus hierarchies to abstract distributed network protocols, operating system concurrency, and database normalization—into plain, lucid international English paired with interactive visual simulators and an integrated Gemini AI tutor.
             </p>
+          </section>
+
+          <section className="space-y-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+            <h2 className="text-lg font-bold text-slate-900 dark:text-white">Editorial Leadership</h2>
+            <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+              <div className="w-12 h-12 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-lg shrink-0">
+                OW
+              </div>
+              <div>
+                <h3 className="font-bold text-slate-900 dark:text-white">Obel William Dak</h3>
+                <p className="text-xs text-blue-600 dark:text-blue-400 font-medium">Founder & Lead Computer Science Educator</p>
+                <p className="text-xs text-slate-500 mt-1">
+                  Author of CS Made Simple foundational guides, course curricula, interactive simulations, and learning architectures.
+                </p>
+              </div>
+            </div>
           </section>
 
           <section className="space-y-3 pt-4 border-t border-slate-100 dark:border-slate-800">
@@ -88,7 +104,7 @@ export const LegalPages: React.FC<LegalPagesProps> = ({
           <section className="space-y-3 pt-4 border-t border-slate-100 dark:border-slate-800">
             <h2 className="text-lg font-bold text-slate-900 dark:text-white">The $0 Budget & Open Philosophy</h2>
             <p>
-              CS Made Simple requires zero subscriptions, zero paid APIs, and zero user logins. Your progress is stored locally in your own browser using standard Web Storage APIs. The site is maintained through non-intrusive, strictly compliant display advertisements.
+              CS Made Simple requires zero subscriptions, zero paid APIs, and zero mandatory user logins. Your progress is stored locally in your own browser using standard Web Storage APIs. The site is maintained through non-intrusive, strictly compliant display advertisements.
             </p>
           </section>
         </div>

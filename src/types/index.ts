@@ -156,6 +156,17 @@ export interface UserProgress {
   preferredTheme: 'light' | 'dark' | 'system';
 }
 
+export interface ChatMessage {
+  id: string;
+  role: 'user' | 'model';
+  text: string;
+  timestamp: string;
+  modelUsed?: string;
+}
+
+export type ChatRole = 'tutor' | 'code_expert' | 'quiz_master';
+export type ChatTaskType = 'general' | 'fast' | 'complex';
+
 export type ActiveView = 
   | 'home'
   | 'courses'
@@ -163,6 +174,7 @@ export type ActiveView =
   | 'lesson'
   | 'quizzes'
   | 'tools'
+  | 'chat'
   | 'exam-prep'
   | 'articles'
   | 'article-detail'

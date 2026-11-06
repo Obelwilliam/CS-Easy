@@ -1,12 +1,18 @@
 # CS Made Simple — Computer Science Made Simple for Everyone
 
-A worldwide educational platform that teaches Computer Science to beginners, university students, self-learners, and aspiring programmers. Built with HTML5, CSS3, React, TypeScript, and Tailwind CSS. Designed to run 100% free forever ($0 hosting budget) on Cloudflare Pages or GitHub Pages with zero external database dependencies.
+Founded and curated by **Obel William Dak**. A worldwide educational platform that teaches Computer Science to beginners, university students, self-learners, and aspiring programmers. Built with HTML5, CSS3, React, TypeScript, and Tailwind CSS. Features full-stack Google Gemini AI multi-turn tutoring and is designed to run 100% free forever ($0 hosting budget) on Cloudflare Pages or GitHub Pages with zero external database dependencies.
 
 ---
 
 ## 🌟 Key Features
 
-1. **8 Comprehensive Educational Disciplines**:
+1. **AI Computer Science Tutor (Powered by Google Gemini)**:
+   - **Multi-turn conversation history**: Maintains contextual memory across continuous learning threads.
+   - **Role-based instruction**:
+     - *Concept Tutor*: General CS conceptual learning powered by `gemini-3.8-flash`.
+     - *Fast Quiz Drill*: Quick flashcard quizzes and rapid concept checks powered by `gemini-3.1-flash-lite`.
+     - *Code & Algorithm Specialist*: Deep code reviews, Big-O derivations, and pointer analysis powered by `gemini-4-argon`.
+   - **Global & Contextual Access**: Available as a dedicated full-page learning hub (`/chat`) and as a floating assistant docked on every lesson.
    - **Programming & OOP**: Java (JVM, bytecode, classes, encapsulation, inheritance), Python, and C/C++.
    - **Data Structures & Algorithms**: Big-O notation, time and space complexity, arrays vs linked lists.
    - **Computer Networking**: Full OSI 7-layer model walkthrough, TCP vs UDP 3-way handshakes, and IPv4 CIDR subnetting.
