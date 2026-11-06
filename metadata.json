@@ -1,0 +1,6 @@
+{
+  "name": "CS Made Simple",
+  "description": "Computer Science Made Simple for Everyone. Master programming, networking, operating systems, web development, and computer fundamentals with practical tutorials and interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
